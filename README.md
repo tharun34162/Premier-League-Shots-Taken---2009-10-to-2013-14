@@ -9,5 +9,6 @@ Best Wishes,
 Tharun
 
 
-Update - December 24th 2026: Filled 5 missing situation entries and corrected own-goal X/Y coordinates (previously recorded from the defending team's perspective). Please refer to the "fix\_shots\_data.py" script. Additionally, the original published Jupyter notebook named "WhoScored Match-Centre Scraping (3) - Cleaning the Shots Data" has been tweaked such that it now contains the fixes present in the "fix\_shots\_data.py" script.
+
+\*\*Update - December 24th 2026\*\*: Filled 5 missing situation entries and corrected own-goal X/Y coordinates (previously recorded from the defending team's perspective). Please refer to the "fix\_shots\_data.py" script. Additionally, the original published Jupyter notebook named "WhoScored Match-Centre Scraping (3) - Cleaning the Shots Data" has been tweaked such that it now contains the fixes present in the "fix\_shots\_data.py" script.
 
